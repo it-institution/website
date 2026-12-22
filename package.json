@@ -33,7 +33,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.4.16",
+    "@biomejs/biome": "2.6.11",
     "@opennextjs/cloudflare": "1.21.2",
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
