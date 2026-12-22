@@ -27,21 +27,21 @@ export type BlogPost = NonNullable<blogType> & {
   };
 };
 
-export type postMetadataType = {
+export interface postMetadataType {
   url: string;
   title: string;
   description?: string;
   draft: boolean;
   date: Date;
   author: authorType;
-};
+}
 
-export type authorType = {
+export interface authorType {
   name: string;
   nickname: string;
   githubUrl: string;
   avatarUrl: string;
-};
+}
 
 export function getPostMetadata(post: BlogPost | undefined): postMetadataType {
   const emptyData = {

@@ -20,7 +20,7 @@ export function BlogList({ posts }: { posts: postMetadataType[] }) {
         <div className="mb-8 flex justify-end">
           <div className="flex items-center gap-2">
             <div className="relative">
-              <RiSearchLine className="-translate-y-1/2 absolute top-1/2 left-3 h-4 w-4 text-neutral-400" />
+              <RiSearchLine className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-neutral-400" />
               <input
                 className="h-8 rounded-full border border-neutral-300 bg-white pr-3 pl-9 text-neutral-900 text-sm placeholder:text-neutral-400 focus:outline-none focus:ring-1 focus:ring-neutral-400"
                 placeholder="Search posts"

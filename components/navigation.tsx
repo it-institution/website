@@ -38,7 +38,7 @@ export default function Navigation() {
   }, [isMobile]);
 
   return (
-    <nav className="-translate-x-1/2 fixed top-6 left-1/2 z-50 rounded-full border border-black/5 bg-white shadow-sm backdrop-blur-md transition-all duration-300 dark:bg-white/90">
+    <nav className="fixed top-6 left-1/2 z-50 -translate-x-1/2 rounded-full border border-black/5 bg-white shadow-sm backdrop-blur-md transition-all duration-300 dark:bg-white/90">
       <div className="flex items-center justify-between gap-6 px-6 py-2">
         <Link href="/">
           <Image alt="Logo" height={30} src={logoImg} width={30} />
@@ -63,7 +63,7 @@ export default function Navigation() {
           />
           <span
             className={`block h-0.5 w-6 rounded bg-gray-700 ${
-              isMenuOpen ? "-rotate-45 -translate-y-1.5" : ""
+              isMenuOpen ? "-translate-y-1.5 -rotate-45" : ""
             }`}
           />
         </button>
