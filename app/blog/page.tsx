@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Container from "@/components/container";
 import { blog, getPostsMetadata } from "@/lib/source";
 import { BlogList } from "./list";
@@ -9,7 +10,9 @@ export default function Page() {
 
   return (
     <Container>
-      <BlogList posts={posts} />
+      <Suspense fallback={<div className="min-h-screen bg-white" />}>
+        <BlogList posts={posts} />
+      </Suspense>
     </Container>
   );
 }

@@ -6,7 +6,10 @@ const config: StorybookConfig = {
     name: "@storybook/nextjs-vite",
     options: {},
   },
-  stories: ["../components/**/*.stories.@(ts|tsx)"],
+  stories: [
+    "../components/**/*.stories.@(ts|tsx)",
+    "../app/**/*.stories.@(ts|tsx)",
+  ],
 };
 
 export default config;
