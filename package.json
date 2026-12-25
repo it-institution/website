@@ -35,10 +35,14 @@
   "devDependencies": {
     "@biomejs/biome": "2.4.16",
     "@opennextjs/cloudflare": "1.21.2",
+    "@storybook/addon-a11y": "^11.1.0",
+    "@storybook/addon-docs": "^11.1.0",
+    "@storybook/nextjs-vite": "^11.1.0",
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "postcss": "8.5.35",
+    "storybook": "^11.1.0",
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
     "ultracite": "6.5.1",
@@ -46,6 +50,7 @@
   },
   "scripts": {
     "build": "next build",
+    "build-storybook": "storybook build",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv env.d.ts",
     "check": "opennextjs-cloudflare build && tsc && wrangler deploy --dry-run",
     "deploy": "opennextjs-cloudflare build && wrangler deploy",
@@ -54,7 +59,8 @@
     "lint:fix": "biome check --write .",
     "postinstall": "fumadocs-mdx",
     "preview": "opennextjs-cloudflare build && wrangler dev",
-    "start": "next start"
+    "start": "next start",
+    "storybook": "storybook dev -p 6006"
   },
   "pnpm": {
     "overrides": {
