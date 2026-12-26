@@ -14,7 +14,10 @@ export default function Footer() {
             <Link href="mailto:contact@inst.it.kr">contact@inst.it.kr</Link>
           </div>
           <div className="mt-4 flex items-center gap-4 md:mt-0">
-            <Link href="https://github.com/it-institution">
+            <Link
+              aria-label="IT Institute GitHub"
+              href="https://github.com/it-institution"
+            >
               <RiGithubFill className="h-5 w-5" />
             </Link>
           </div>
