@@ -44,7 +44,7 @@
     "postcss": "8.5.35",
     "storybook": "^11.1.0",
     "tailwindcss": "4.3.5",
-    "typescript": "5.9.3",
+    "typescript": "7.1.2",
     "ultracite": "6.5.1",
     "wrangler": "4.176.2"
   },
